@@ -1,4 +1,7 @@
 #!/bin/bash -e
+# reconfigure: yes
+# reconfigure-title: TYPO3
+# reconfigure-description: Change the administrator password, email and install tool password.
 # set typo3 admin password
 
 . /etc/default/inithooks
