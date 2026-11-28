@@ -35,6 +35,8 @@ turnkey-composer validate --no-check-publish --no-interaction >/dev/null
 
 CURL=(curl --fail --silent --show-error --insecure)
 BASE_URL=https://127.0.0.1
+test ! -e "$WEBROOT/config/sites/main/config.yaml"
+grep -Fxq 'base: /' "$WEBROOT/config/sites/introduction/config.yaml"
 "${CURL[@]}" "$BASE_URL/" --output "$TMPDIR/front.html"
 grep -Fq 'TYPO3 Introduction Package' "$TMPDIR/front.html"
 "${CURL[@]}" --location https://127.0.0.1:12322/ \

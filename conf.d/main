@@ -55,10 +55,9 @@ TYPO3_DB_DRIVER=mysqli \
  TYPO3_SETUP_ADMIN_EMAIL=$ADMIN_EMAIL \
  TYPO3_SETUP_ADMIN_USERNAME=$ADMIN_NAME \
  TYPO3_SETUP_ADMIN_PASSWORD=$ADMIN_PASS \
- TYPO3_SETUP_CREATE_SITE="https://localhost/" \
  TYPO3_PROJECT_NAME="TurnKey TYPO3" \
  TYPO3_SERVER_TYPE="apache" \
- turnkey-composer exec typo3 setup
+ turnkey-composer exec -- typo3 setup --no-interaction
 
 COMPOSER_MEMORY_LIMIT=-1 turnkey-composer exec typo3 extension:setup
 
